@@ -1,5 +1,3 @@
-# Release Process
-
 ## Branches
 
 - `develop` is the `default` branch that should be used for development and is the one that gets dependabot updates
