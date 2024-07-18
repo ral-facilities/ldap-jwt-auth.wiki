@@ -28,8 +28,9 @@ If only updating a Docker base image (e.g. for a security update), a patch versi
 
 1. Merge the update into the appropriate release branch
 2. Pull the release branch locally
-3. Tag the release branch with the same latest tag for that release branch e.g. `git tag vX.Y.Z --force` (The force is needed as it should already exist)
-4. Then push the tags to origin using `git push origin <release branch> --tags --force`
+3. Ensure any local tags have been removed e.g. `git fetch --prune --prune-tags`
+4. Tag the release branch with the same latest tag for that release branch e.g. `git tag vX.Y.Z --force` (The force is needed as it should already exist)
+5. Then push the tags to origin using `git push origin <release branch> --tags --force`
 
 This will trigger the `release-build` action that will generate and push a new Docker image to Harbor with the tags `X.Y` and `X.Y.Z`. The release notes do not need updating in this case.
 
