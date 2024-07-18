@@ -37,3 +37,11 @@ This will trigger the `release-build` action that will generate and push a new D
 > [!WARNING]  
 > Do not attempt to patch a non latest patch version this way, as the `X.Y` tag should point to the latest version of the minor release.
 
+## Notes
+### Cherry picking docker image or package updates
+If you wish to update a Docker image or package update on a release branch that has already been merged on develop without merging all other changes on the current develop branch, use the following steps:
+
+1. Checkout a new branch to merged into the release branch e.g. `patch-docker-images`
+2. Find the commit SHA of the update commit(s) you wish to put onto the release branch (can be found through git log or via GitHub) - Merge commits should be ignored.
+3. While on the new branch Use `git git cherry-pick commitSha1 commitSha2 ...`
+4. Create a PR merging the new branch into the release branch
