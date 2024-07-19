@@ -31,14 +31,15 @@ If only updating a Docker base image (e.g. for a security update), a patch versi
 3. Ensure any local tags have been removed e.g. `git fetch --prune --prune-tags`
 4. Tag the release branch with the same latest tag for that release branch e.g. `git tag vX.Y.Z --force` (The force is needed as it should already exist)
 5. Then push the tags to origin using `git push origin <release branch> --tags --force`
-6. Create a PR to merge the release branch back into `develop`
-> [!CAUTION]  
-> **DO NOT delete the release branch after merging the PR.**
 
 This will trigger the `release-build` action that will generate and push a new Docker image to Harbor with the tags `X.Y` and `X.Y.Z`. The release notes do not need updating in this case.
 
 > [!WARNING]  
 > **Do NOT attempt to patch a non latest patch version this way, as the `X.Y` tag should point to the latest version of the minor release.**
+
+6. Create a PR to merge the release branch back into `develop`
+> [!CAUTION]  
+> **DO NOT delete the release branch after merging the PR.**
 
 ## Notes
 ### Dependabot Docker image and GitHub Action PR updates
