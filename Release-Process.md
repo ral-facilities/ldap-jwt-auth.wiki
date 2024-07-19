@@ -38,6 +38,20 @@ This will trigger the `release-build` action that will generate and push a new D
 > Do not attempt to patch a non latest patch version this way, as the `X.Y` tag should point to the latest version of the minor release.
 
 ## Notes
+### Dependabot Docker image and GitHub Action PR updates
+You should merge Dependabot Docker image and GitHub Action PRs into the release branch rather than `develop`. This way you will not need to cherry pick any of the commits if these updates went into `develop` first. To do this, follow the steps below:
+1. Change the base branch from `develop` to the release branch from the PR on GitHub.
+2. Checkout and pull the latest change for the PR branch locally.
+3. Rebase the PR branch on top of the release branch (Please note that if you try to do the rebase with dependabot directly from GitHub then it will change the base branch back to `develop`).
+   ```sh
+   git fetch origin
+   git rebase <release branch>
+   ```
+4. Push the changes to remote.
+   ```sh
+   git push --force-with-lease
+   ```
+
 ### Cherry picking Docker image or package updates onto a release branch
 If you wish to update a Docker image or package update on a release branch that has already been merged on develop without merging all other changes on the current develop branch, use the following steps:
 
