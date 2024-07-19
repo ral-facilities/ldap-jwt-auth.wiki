@@ -17,7 +17,6 @@ When it is time to release the following steps should be followed
    1. Creating a new tag of the version in the form `vX.Y.Z`
    2. Select the release branch as the target and click `Generate release notes` (Then modify as appropriate)
    3. Ensure `Set as the latest release` is checked as appropriate
-   4. Ensure `Set as the latest release` is checked as appropriate
    5. Click `Publish release`
 
 This will trigger the `release-build` action that will generate and push a new Docker image to Harbor with the tags `X.Y` and `X.Y.Z`.
