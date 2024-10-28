@@ -21,6 +21,10 @@ When it is time to release the following steps should be followed
 
 This will trigger the `release-build` action that will generate and push a new Docker image to Harbor with the tags `X.Y` and `X.Y.Z`.
 
+## For a bug fix on a release
+
+If there is a bug that needs fixing on a specific release branch. The changes are most easily made on that release branch. After the required fixes are merged, the changes can be merged up any newer release branches and then into develop. To release follow the same steps as for [general releases](#For-general-releases) but ignore step 2.
+
 ## For a Docker image patch
 
 If only updating a Docker base image (e.g. for a security update), a patch version is not required. In this case you should
