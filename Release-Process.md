@@ -17,13 +17,13 @@ When it is time to release the following steps should be followed
    1. Creating a new tag of the version in the form `vX.Y.Z`
    2. Select the release branch as the target and click `Generate release notes` (Then modify as appropriate)
    3. Ensure `Set as the latest release` is checked as appropriate
-   5. Click `Publish release`
+   4. Click `Publish release`
 
 This will trigger the `release-build` action that will generate and push a new Docker image to Harbor with the tags `X.Y` and `X.Y.Z`.
 
 ## For a bug fix on a release
 
-If there is a bug that needs fixing on a specific release branch. The changes are most easily made on that release branch. After the required fixes are merged, the changes can be merged up any newer release branches and then into develop. To release follow the same steps as for [general releases](#For-general-releases) but ignore step 2.
+If there is a bug that needs fixing on a specific release branch. The changes are most easily made on that release branch. After the required fixes are merged, the changes can be merged into any newer release branches and then into develop. To release follow the same steps as for [general releases](#For-general-releases) but ignore step 2.
 
 ## For a Docker image patch
 
