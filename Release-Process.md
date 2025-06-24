@@ -11,9 +11,11 @@
 
 When it is time to release the following steps should be followed
 
-1. Update the version within the `pyproject.toml` following https://semver.org/
-2. Merge develop into the appropriate release branch
-3. Go to the GitHub Releases section and create a new release
+1. Create a branch for the specific release e.g. vX.Y.Z from `develop`
+2. Update the version within the `pyproject.toml` following https://semver.org/
+3. Create a PR merging the new branch from 1. into the appropriate release branch (e.g. `main`, `v1.x` etc), resolving any merge conflicts and requesting a review as required
+4. Merge the PR
+5. Go to the GitHub Releases section and create a new release
    1. Creating a new tag of the version in the form `vX.Y.Z`
    2. Select the release branch as the target and click `Generate release notes` (Then modify as appropriate)
    3. Ensure `Set as the latest release` is checked as appropriate
@@ -21,9 +23,13 @@ When it is time to release the following steps should be followed
 
 This will trigger the `release-build` action that will generate and push a new Docker image to Harbor with the tags `X.Y` and `X.Y.Z`.
 
+6. Create a PR to merge the release branch back into `develop` to ensure any new commits are added
+> [!CAUTION]  
+> **DO NOT delete the release branch after merging the PR.**
+
 ## For a bug fix on a release
 
-If there is a bug that needs fixing on a specific release branch. The changes are most easily made on that release branch. After the required fixes are merged, the changes can be merged up into any newer release branches and then into develop. To release follow the same steps as for [general releases](#For-general-releases) but ignore step 2.
+If there is a bug that needs fixing on a specific release branch. The changes are most easily made on that release branch. After the required fixes are merged, the changes can be merged up into any newer release branches and then into develop. To release follow the same steps as for [general releases](#For-general-releases) but ignore use the release branch instead of develop for step 1.
 
 ## For a Docker image patch
 
