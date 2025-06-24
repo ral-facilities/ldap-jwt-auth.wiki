@@ -26,7 +26,7 @@ This will trigger the `release-build` action that will generate and push a new D
 
 ## For a bug fix on a release
 
-If there is a bug that needs fixing on a specific release branch. The changes are most easily made on that release branch. After the required fixes are merged, the changes can be merged up into any newer release branches and then into develop. To release follow the same steps as for [general releases](#For-general-releases) but ignore use the release branch instead of develop for step 1.
+If there is a bug that needs fixing on a specific release branch. The changes are most easily made on that release branch. After the required fixes are merged, the changes can be merged up into any newer release branches and then into develop. To release follow the same steps as for [general releases](#For-general-releases) but use the release branch instead of `develop` for step 1.
 
 ## For a Docker image patch
 
