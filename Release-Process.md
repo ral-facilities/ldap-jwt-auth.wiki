@@ -11,7 +11,7 @@
 
 When it is time to release the following steps should be followed
 
-1. Create a branch for the specific release e.g. vX.Y.Z from `develop`
+1. Create a branch for the specific release e.g. `vX.Y.Z` from `develop`
 2. Update the version within the `pyproject.toml` following https://semver.org/
 3. Create a PR merging the new branch from 1. into the appropriate release branch (e.g. `main`, `v1.x` etc), resolving any merge conflicts and requesting a review as required
 4. Merge the PR
