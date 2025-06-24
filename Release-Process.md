@@ -1,11 +1,8 @@
 ## Branches
 
 - `develop` is the `default` branch that should be used for development and is the one that gets dependabot updates
-
-### Release branches
-
 - `main` should be the latest release branch
-- `v1.x`, `v2.x` should only be created from main when older versions must be maintained e.g. if a facility cannot upgrade immediately due to migrations.
+- `v1.x`, `v2.x` are release branches that should only be created from main when older versions must be maintained e.g. if a facility cannot upgrade immediately due to migrations.
 
 ## For general releases
 
