@@ -11,7 +11,7 @@ When it is time to release the following steps should be followed
 1. Create a branch for the specific release e.g. `vX.Y.Z` from `develop`
 2. Update the version within the `pyproject.toml` following https://semver.org/
 3. Create a PR merging the new branch from 1. into the appropriate release branch (e.g. `main`, `v1.x` etc), resolving any merge conflicts and requesting a review as required
-4. Merge the PR
+4. Merge the PR and delete the branch from step 1
 5. Go to the GitHub Releases section and create a new release
    1. Creating a new tag of the version in the form `vX.Y.Z`
    2. Select the release branch as the target and click `Generate release notes` (Then modify as appropriate)
@@ -22,7 +22,7 @@ This will trigger the `release-build` action that will generate and push a new D
 
 6. Create a PR to merge the release branch back into `develop` to ensure any new commits are added
 > [!CAUTION]  
-> **DO NOT delete the release branch after merging the PR.**
+> **In step 6 DO NOT delete the release branch after merging the PR.**
 
 ## For a bug fix on a release
 
@@ -45,7 +45,7 @@ This will trigger the `release-build` action that will generate and push a new D
 
 6. Create a PR to merge the release branch back into `develop`
 > [!CAUTION]  
-> **DO NOT delete the release branch after merging the PR.**
+> **In step 6 DO NOT delete the release branch after merging the PR.**
 
 ## Notes
 ### Dependabot Docker image and GitHub Action PR updates
