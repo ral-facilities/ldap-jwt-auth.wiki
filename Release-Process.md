@@ -22,7 +22,7 @@ This will trigger the `release-build` action that will generate and push a new D
 
 6. Create a PR to merge the release branch back into `develop` to ensure any new commits are added
 > [!CAUTION]  
-> **In step 6 DO NOT delete the release branch after merging the PR.**
+> **DO NOT delete the release branch after merging the PR in step 6.**
 
 ## For a bug fix on a release
 
@@ -45,7 +45,7 @@ This will trigger the `release-build` action that will generate and push a new D
 
 6. Create a PR to merge the release branch back into `develop`
 > [!CAUTION]  
-> **In step 6 DO NOT delete the release branch after merging the PR.**
+> **DO NOT delete the release branch after merging the PR in step 6.**
 
 ## Notes
 ### Dependabot Docker image and GitHub Action PR updates
