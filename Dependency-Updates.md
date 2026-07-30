@@ -9,7 +9,7 @@ We use `uv` to manage dependencies and rely on Dependabot for automatic updates.
 Currently Dependabot is configured to run on both `main` and `develop` branches and will update the following:
 
 ## `develop`
-- Direct dependencies referenced in the `package.json`
+- Direct dependencies referenced in the `pyproject.toml`
 - Github actions dependencies
 - Docker images found in the `Dockerfile`
 
